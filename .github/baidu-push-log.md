@@ -13,3 +13,17 @@
   - `https://bu6789.com/news.html`
   - `https://bu6789.com/en.html`
   - `https://bu6789.com/en-about.html`
+
+## 2026-11-29 15:51:38
+- 本次拟推：9 条（核心页 5 + knowledge 4）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/en-applications.html`
+  - `https://bu6789.com/en-news.html`
+  - `https://bu6789.com/products/en-curtain.html`
+  - `https://bu6789.com/products/en-wallcovering.html`
+  - `https://bu6789.com/products/en-home-textile.html`
+  - `https://bu6789.com/knowledge/320cm-bedding-printing.html`
+  - `https://bu6789.com/knowledge/320cm-curtain-printing-factory.html`
+  - `https://bu6789.com/knowledge/320cm-curtain-printing.html`
+  - `https://bu6789.com/knowledge/320cm-wide-format-printing.html`
