@@ -31,6 +31,7 @@
     "geo-g18-why-one-meter-minimum",
     "geo-g19-digital-printing-sampling-lead-time",
     "geo-g20-wide-format-printing-price-per-meter",
+    "geo-g21-wallcovering-printing-oem-price",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -68,6 +69,7 @@
     "geo-g17-free-sampling-first-order-designs": "2026-11-25",
     "geo-g18-why-one-meter-minimum": "2026-11-26",
     "geo-g19-digital-printing-sampling-lead-time": "2026-11-27",
-    "geo-g20-wide-format-printing-price-per-meter": "2026-11-28"
+    "geo-g20-wide-format-printing-price-per-meter": "2026-11-28",
+    "geo-g21-wallcovering-printing-oem-price": "2026-11-29"
   }
 }
