@@ -27,3 +27,17 @@
   - `https://bu6789.com/knowledge/320cm-curtain-printing-factory.html`
   - `https://bu6789.com/knowledge/320cm-curtain-printing.html`
   - `https://bu6789.com/knowledge/320cm-wide-format-printing.html`
+
+## 2026-11-30 16:52:22
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/advertising-exhibition-printing.html`
+  - `https://bu6789.com/knowledge/background-wall-custom-printing.html`
+  - `https://bu6789.com/knowledge/batch-consistency.html`
+  - `https://bu6789.com/knowledge/bath-curtain-printing.html`
+  - `https://bu6789.com/knowledge/bedding-set-printing.html`
+  - `https://bu6789.com/knowledge/blackout-curtain-printing.html`
+  - `https://bu6789.com/knowledge/carpet-mat-printing.html`
+  - `https://bu6789.com/knowledge/chenille-curtain-printing.html`
+  - `https://bu6789.com/knowledge/color-management.html`
