@@ -34,6 +34,7 @@
     "geo-g21-wallcovering-printing-oem-price",
     "geo-g22-curtain-printing-processing-fee",
     "geo-g23-bulk-order-pricing-basis",
+    "geo-g24-printing-quote-dimensions",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -74,6 +75,7 @@
     "geo-g20-wide-format-printing-price-per-meter": "2026-11-28",
     "geo-g21-wallcovering-printing-oem-price": "2026-11-29",
     "geo-g22-curtain-printing-processing-fee": "2026-11-30",
-    "geo-g23-bulk-order-pricing-basis": "2026-12-01"
+    "geo-g23-bulk-order-pricing-basis": "2026-12-01",
+    "geo-g24-printing-quote-dimensions": "2026-12-02"
   }
 }
