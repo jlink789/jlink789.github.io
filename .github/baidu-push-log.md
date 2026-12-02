@@ -55,3 +55,17 @@
   - `https://bu6789.com/knowledge/digital-vs-traditional-printing.html`
   - `https://bu6789.com/knowledge/direct-wallcovering-printing.html`
   - `https://bu6789.com/knowledge/disperse-dye-printing.html`
+
+## 2026-12-03 05:54:41
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-320cm-bedding-printing.html`
+  - `https://bu6789.com/knowledge/en-320cm-curtain-printing-factory.html`
+  - `https://bu6789.com/knowledge/en-320cm-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-320cm-wide-format-printing.html`
+  - `https://bu6789.com/knowledge/en-batch-consistency.html`
+  - `https://bu6789.com/knowledge/en-bedding-set-printing.html`
+  - `https://bu6789.com/knowledge/en-blackout-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-chenille-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-color-management.html`
