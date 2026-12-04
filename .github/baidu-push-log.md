@@ -69,3 +69,17 @@
   - `https://bu6789.com/knowledge/en-blackout-curtain-printing.html`
   - `https://bu6789.com/knowledge/en-chenille-curtain-printing.html`
   - `https://bu6789.com/knowledge/en-color-management.html`
+
+## 2026-12-04 09:21:46
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-curtain-digital-printing.html`
+  - `https://bu6789.com/knowledge/en-curtain-oem.html`
+  - `https://bu6789.com/knowledge/en-curtain-printing-factory.html`
+  - `https://bu6789.com/knowledge/en-digital-printing-color-control.html`
+  - `https://bu6789.com/knowledge/en-digital-printing-color-fastness.html`
+  - `https://bu6789.com/knowledge/en-digital-printing-width-options.html`
+  - `https://bu6789.com/knowledge/en-digital-vs-traditional-printing.html`
+  - `https://bu6789.com/knowledge/en-direct-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/en-disperse-dye-printing.html`
