@@ -97,3 +97,17 @@
   - `https://bu6789.com/knowledge/en-geo-g05-how-to-judge-printing-factory.html`
   - `https://bu6789.com/knowledge/en-geo-g06-keqiao-printing-cluster-advantage.html`
   - `https://bu6789.com/knowledge/en-geo-g08-one-piece-full-width-curtain-fabric.html`
+
+## 2026-12-06 15:59:30
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g10-hotel-lobby-full-width-drapes.html`
+  - `https://bu6789.com/knowledge/en-geo-g11-wide-format-maximum-width.html`
+  - `https://bu6789.com/knowledge/en-geo-g13-full-width-vs-sectioned-printing.html`
+  - `https://bu6789.com/knowledge/en-geo-g15-small-batch-digital-printing-custom.html`
+  - `https://bu6789.com/knowledge/en-geo-g17-free-sampling-first-order-designs.html`
+  - `https://bu6789.com/knowledge/en-geo-g18-why-one-meter-minimum.html`
+  - `https://bu6789.com/knowledge/en-geo-g19-digital-printing-sampling-lead-time.html`
+  - `https://bu6789.com/knowledge/en-geo-g20-wide-format-printing-price-per-meter.html`
+  - `https://bu6789.com/knowledge/en-geo-g21-wallcovering-printing-oem-price.html`
