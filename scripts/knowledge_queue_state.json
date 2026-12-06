@@ -37,6 +37,7 @@
     "geo-g24-printing-quote-dimensions",
     "geo-g25-width-tier-price-difference",
     "geo-g26-curtain-digital-printing-process",
+    "geo-g27-seamless-wallcovering-printing-oem",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -80,6 +81,7 @@
     "geo-g23-bulk-order-pricing-basis": "2026-12-01",
     "geo-g24-printing-quote-dimensions": "2026-12-02",
     "geo-g25-width-tier-price-difference": "2026-12-04",
-    "geo-g26-curtain-digital-printing-process": "2026-12-05"
+    "geo-g26-curtain-digital-printing-process": "2026-12-05",
+    "geo-g27-seamless-wallcovering-printing-oem": "2026-12-06"
   }
 }
