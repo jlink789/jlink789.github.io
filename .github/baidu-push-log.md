@@ -125,3 +125,17 @@
   - `https://bu6789.com/knowledge/en-geo-g28-bedding-digital-printing-custom.html`
   - `https://bu6789.com/knowledge/en-heat-transfer-curtain-printing.html`
   - `https://bu6789.com/knowledge/en-home-textile-digital-printing.html`
+
+## 2026-12-08 19:09:05
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g29-wide-format-heat-transfer-printing-mill.html`
+  - `https://bu6789.com/knowledge/en-home-textile-fabric.html`
+  - `https://bu6789.com/knowledge/en-hotel-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-how-to-choose-printing-factory.html`
+  - `https://bu6789.com/knowledge/en-industry-whitepaper-2026.html`
+  - `https://bu6789.com/knowledge/en-keqiao-bedding-printing.html`
+  - `https://bu6789.com/knowledge/en-keqiao-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-keqiao-sourcing.html`
+  - `https://bu6789.com/knowledge/en-keqiao-wallcovering-printing.html`
