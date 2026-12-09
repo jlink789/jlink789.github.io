@@ -139,3 +139,17 @@
   - `https://bu6789.com/knowledge/en-keqiao-curtain-printing.html`
   - `https://bu6789.com/knowledge/en-keqiao-sourcing.html`
   - `https://bu6789.com/knowledge/en-keqiao-wallcovering-printing.html`
+
+## 2026-12-09 19:51:42
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g30-process-selection-by-category.html`
+  - `https://bu6789.com/knowledge/en-mural-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/en-one-meter-minimum-printing.html`
+  - `https://bu6789.com/knowledge/en-one-piece-full-width-printing.html`
+  - `https://bu6789.com/knowledge/en-polyester-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-polyester-fabric.html`
+  - `https://bu6789.com/knowledge/en-seamless-curtain-printing.html`
+  - `https://bu6789.com/knowledge/en-shaoxing-keqiao-printing-factory.html`
+  - `https://bu6789.com/knowledge/en-small-batch-curtain-printing.html`
