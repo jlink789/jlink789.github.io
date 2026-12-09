@@ -7165,7 +7165,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -7752,6 +7752,15 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://bu6789.com/knowledge/en-geo-g30-process-selection-by-category.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g30-process-selection-by-category.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html"/>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://bu6789.com/knowledge/en-heat-transfer-curtain-printing.html</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/heat-transfer-curtain-printing.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-heat-transfer-curtain-printing.html"/>
@@ -8198,6 +8207,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g29-wide-format-heat-transfer-printing-mill.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g29-wide-format-heat-transfer-printing-mill.html"/>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g30-process-selection-by-category.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html"/>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8830,7 +8848,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/insights/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/insights/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/insights/index.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
   </url>
@@ -8839,7 +8857,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/insights/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/insights/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/insights/index.html"/>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
