@@ -153,3 +153,17 @@
   - `https://bu6789.com/knowledge/en-seamless-curtain-printing.html`
   - `https://bu6789.com/knowledge/en-shaoxing-keqiao-printing-factory.html`
   - `https://bu6789.com/knowledge/en-small-batch-curtain-printing.html`
+
+## 2026-12-10 22:45:27
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g31-disperse-vs-heat-transfer-printing.html`
+  - `https://bu6789.com/knowledge/en-small-batch-custom-printing.html`
+  - `https://bu6789.com/knowledge/en-sublimation-bedding-printing.html`
+  - `https://bu6789.com/knowledge/en-ultra-wide-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/en-wallcovering-digital-printing.html`
+  - `https://bu6789.com/knowledge/en-wallcovering-seamless.html`
+  - `https://bu6789.com/knowledge/en-wide-format-digital-printing.html`
+  - `https://bu6789.com/knowledge/export-quality.html`
+  - `https://bu6789.com/knowledge/free-sampling-digital-printing.html`
