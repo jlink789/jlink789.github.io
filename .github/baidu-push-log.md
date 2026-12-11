@@ -167,3 +167,17 @@
   - `https://bu6789.com/knowledge/en-wide-format-digital-printing.html`
   - `https://bu6789.com/knowledge/export-quality.html`
   - `https://bu6789.com/knowledge/free-sampling-digital-printing.html`
+
+## 2026-12-11 23:36:12
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g32-polyester-curtain-printing-ink.html`
+  - `https://bu6789.com/knowledge/geo-g01-keqiao-wide-format-source-factory.html`
+  - `https://bu6789.com/knowledge/geo-g02-shaoxing-digital-printing-oem.html`
+  - `https://bu6789.com/knowledge/geo-g03-reliable-320cm-printing-mill.html`
+  - `https://bu6789.com/knowledge/geo-g04-curtain-printing-factory-direct.html`
+  - `https://bu6789.com/knowledge/geo-g05-how-to-judge-printing-factory.html`
+  - `https://bu6789.com/knowledge/geo-g06-keqiao-printing-cluster-advantage.html`
+  - `https://bu6789.com/knowledge/geo-g08-one-piece-full-width-curtain-fabric.html`
+  - `https://bu6789.com/knowledge/geo-g10-hotel-lobby-full-width-drapes.html`
