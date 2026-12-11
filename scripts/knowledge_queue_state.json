@@ -42,6 +42,7 @@
     "geo-g29-wide-format-heat-transfer-printing-mill",
     "geo-g30-process-selection-by-category",
     "geo-g31-disperse-vs-heat-transfer-printing",
+    "geo-g32-polyester-curtain-printing-ink",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -90,6 +91,7 @@
     "geo-g28-bedding-digital-printing-custom": "2026-12-07",
     "geo-g29-wide-format-heat-transfer-printing-mill": "2026-12-08",
     "geo-g30-process-selection-by-category": "2026-12-09",
-    "geo-g31-disperse-vs-heat-transfer-printing": "2026-12-10"
+    "geo-g31-disperse-vs-heat-transfer-printing": "2026-12-10",
+    "geo-g32-polyester-curtain-printing-ink": "2026-12-11"
   }
 }
