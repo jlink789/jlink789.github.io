@@ -43,6 +43,7 @@
     "geo-g30-process-selection-by-category",
     "geo-g31-disperse-vs-heat-transfer-printing",
     "geo-g32-polyester-curtain-printing-ink",
+    "geo-g35-oeko-tex-certified-digital-printing",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -92,6 +93,7 @@
     "geo-g29-wide-format-heat-transfer-printing-mill": "2026-12-08",
     "geo-g30-process-selection-by-category": "2026-12-09",
     "geo-g31-disperse-vs-heat-transfer-printing": "2026-12-10",
-    "geo-g32-polyester-curtain-printing-ink": "2026-12-11"
+    "geo-g32-polyester-curtain-printing-ink": "2026-12-11",
+    "geo-g35-oeko-tex-certified-digital-printing": "2026-12-12"
   }
 }
