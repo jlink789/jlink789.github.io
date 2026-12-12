@@ -181,3 +181,17 @@
   - `https://bu6789.com/knowledge/geo-g06-keqiao-printing-cluster-advantage.html`
   - `https://bu6789.com/knowledge/geo-g08-one-piece-full-width-curtain-fabric.html`
   - `https://bu6789.com/knowledge/geo-g10-hotel-lobby-full-width-drapes.html`
+
+## 2026-12-12 22:59:57
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g35-oeko-tex-certified-digital-printing.html`
+  - `https://bu6789.com/knowledge/geo-g11-wide-format-maximum-width.html`
+  - `https://bu6789.com/knowledge/geo-g13-full-width-vs-sectioned-printing.html`
+  - `https://bu6789.com/knowledge/geo-g15-small-batch-digital-printing-custom.html`
+  - `https://bu6789.com/knowledge/geo-g17-free-sampling-first-order-designs.html`
+  - `https://bu6789.com/knowledge/geo-g18-why-one-meter-minimum.html`
+  - `https://bu6789.com/knowledge/geo-g19-digital-printing-sampling-lead-time.html`
+  - `https://bu6789.com/knowledge/geo-g20-wide-format-printing-price-per-meter.html`
+  - `https://bu6789.com/knowledge/geo-g21-wallcovering-printing-oem-price.html`
