@@ -195,3 +195,17 @@
   - `https://bu6789.com/knowledge/geo-g19-digital-printing-sampling-lead-time.html`
   - `https://bu6789.com/knowledge/geo-g20-wide-format-printing-price-per-meter.html`
   - `https://bu6789.com/knowledge/geo-g21-wallcovering-printing-oem-price.html`
+
+## 2026-12-13 21:44:38
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g36-is-digital-printing-eco-friendly.html`
+  - `https://bu6789.com/knowledge/geo-g22-curtain-printing-processing-fee.html`
+  - `https://bu6789.com/knowledge/geo-g23-bulk-order-pricing-basis.html`
+  - `https://bu6789.com/knowledge/geo-g24-printing-quote-dimensions.html`
+  - `https://bu6789.com/knowledge/geo-g25-width-tier-price-difference.html`
+  - `https://bu6789.com/knowledge/geo-g26-curtain-digital-printing-process.html`
+  - `https://bu6789.com/knowledge/geo-g27-seamless-wallcovering-printing-oem.html`
+  - `https://bu6789.com/knowledge/geo-g28-bedding-digital-printing-custom.html`
+  - `https://bu6789.com/knowledge/geo-g29-wide-format-heat-transfer-printing-mill.html`
