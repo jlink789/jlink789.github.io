@@ -209,3 +209,17 @@
   - `https://bu6789.com/knowledge/geo-g27-seamless-wallcovering-printing-oem.html`
   - `https://bu6789.com/knowledge/geo-g28-bedding-digital-printing-custom.html`
   - `https://bu6789.com/knowledge/geo-g29-wide-format-heat-transfer-printing-mill.html`
+
+## 2026-12-14 22:44:10
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g37-delta-e-acceptance-criteria.html`
+  - `https://bu6789.com/knowledge/geo-g30-process-selection-by-category.html`
+  - `https://bu6789.com/knowledge/geo-g31-disperse-vs-heat-transfer-printing.html`
+  - `https://bu6789.com/knowledge/geo-g32-polyester-curtain-printing-ink.html`
+  - `https://bu6789.com/knowledge/geo-g35-oeko-tex-certified-digital-printing.html`
+  - `https://bu6789.com/knowledge/geo-g36-is-digital-printing-eco-friendly.html`
+  - `https://bu6789.com/knowledge/geo-g37-delta-e-acceptance-criteria.html`
+  - `https://bu6789.com/knowledge/heat-transfer-curtain-printing.html`
+  - `https://bu6789.com/knowledge/home-textile-digital-printing.html`
