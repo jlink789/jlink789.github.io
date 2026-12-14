@@ -45,6 +45,7 @@
     "geo-g32-polyester-curtain-printing-ink",
     "geo-g35-oeko-tex-certified-digital-printing",
     "geo-g36-is-digital-printing-eco-friendly",
+    "geo-g37-delta-e-acceptance-criteria",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -96,6 +97,7 @@
     "geo-g31-disperse-vs-heat-transfer-printing": "2026-12-10",
     "geo-g32-polyester-curtain-printing-ink": "2026-12-11",
     "geo-g35-oeko-tex-certified-digital-printing": "2026-12-12",
-    "geo-g36-is-digital-printing-eco-friendly": "2026-12-13"
+    "geo-g36-is-digital-printing-eco-friendly": "2026-12-13",
+    "geo-g37-delta-e-acceptance-criteria": "2026-12-14"
   }
 }
