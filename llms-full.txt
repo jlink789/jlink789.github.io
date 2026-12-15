@@ -361,6 +361,7 @@ A: 提供，每批次大货附检测报告。
 - 数码印花有 OEKO-TEX 认证吗？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g35-oeko-tex-certified-digital-printing.html
 - 数码印花环保吗？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g36-is-digital-printing-eco-friendly.html
 - 数码印花色差 ΔE 多少以内算合格？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g37-delta-e-acceptance-criteria.html
+- 数码印花耐洗耐光色牢度什么级别？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g38-wash-light-fastness-standards.html
 <!-- KB-GROW:END -->
 - 知识库首页（中英双语）：https://bu6789.com/knowledge/index.html
 
