@@ -237,3 +237,7 @@
   - `https://bu6789.com/knowledge/index.html`
   - `https://bu6789.com/knowledge/industry-whitepaper-2026.html`
   - `https://bu6789.com/knowledge/insights/2026-10-17.html`
+
+## 2026-12-16 19:52:58
+- 本次拟推：9 条（核心 0 + knowledge 9）
+- 结果：❌ 接口失败 `HTTP 400: Bad Request` / {"error":400,"message":"over quota"}
