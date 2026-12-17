@@ -241,3 +241,17 @@
 ## 2026-12-16 19:52:58
 - 本次拟推：9 条（核心 0 + knowledge 9）
 - 结果：❌ 接口失败 `HTTP 400: Bad Request` / {"error":400,"message":"over quota"}
+
+## 2026-12-17 14:23:57
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g39-bulk-matches-approved-sample.html`
+  - `https://bu6789.com/knowledge/en-geo-g40-curtain-sampling-schedule.html`
+  - `https://bu6789.com/knowledge/geo-g39-bulk-matches-approved-sample.html`
+  - `https://bu6789.com/knowledge/geo-g40-curtain-sampling-schedule.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-18.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-19.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-20.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-21.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-22.html`
