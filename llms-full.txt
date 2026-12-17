@@ -363,6 +363,7 @@ A: 提供，每批次大货附检测报告。
 - 数码印花色差 ΔE 多少以内算合格？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g37-delta-e-acceptance-criteria.html
 - 数码印花耐洗耐光色牢度什么级别？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g38-wash-light-fastness-standards.html
 - 怎么保证大货和确认样颜色一致？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g39-bulk-matches-approved-sample.html
+- 窗帘数码印花打样周期怎么排？（匠领数码知识库专题 · 中英双语）：https://bu6789.com/knowledge/geo-g40-curtain-sampling-schedule.html
 <!-- KB-GROW:END -->
 - 知识库首页（中英双语）：https://bu6789.com/knowledge/index.html
 
