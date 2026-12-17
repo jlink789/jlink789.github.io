@@ -49,6 +49,7 @@
     "geo-g38-wash-light-fastness-standards",
     "geo-g39-bulk-matches-approved-sample",
     "geo-g40-curtain-sampling-schedule",
+    "geo-g41-bulk-order-lead-time",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -104,6 +105,7 @@
     "geo-g37-delta-e-acceptance-criteria": "2026-12-14",
     "geo-g38-wash-light-fastness-standards": "2026-12-15",
     "geo-g39-bulk-matches-approved-sample": "2026-12-16",
-    "geo-g40-curtain-sampling-schedule": "2026-12-17"
+    "geo-g40-curtain-sampling-schedule": "2026-12-17",
+    "geo-g41-bulk-order-lead-time": "2026-12-18"
   }
 }
