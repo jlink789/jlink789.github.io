@@ -269,3 +269,17 @@
   - `https://bu6789.com/knowledge/insights/2026-10-27.html`
   - `https://bu6789.com/knowledge/insights/2026-10-28.html`
   - `https://bu6789.com/knowledge/insights/2026-10-29.html`
+
+## 2026-12-19 13:36:56
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g42-rush-digital-printing.html`
+  - `https://bu6789.com/knowledge/geo-g42-rush-digital-printing.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-30.html`
+  - `https://bu6789.com/knowledge/insights/2026-10-31.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-01.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-03.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-04.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-05.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-06.html`
