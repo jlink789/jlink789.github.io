@@ -7165,7 +7165,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -7851,6 +7851,15 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://bu6789.com/knowledge/en-geo-g43-why-digital-printing-is-faster.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g43-why-digital-printing-is-faster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html"/>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://bu6789.com/knowledge/en-heat-transfer-curtain-printing.html</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/heat-transfer-curtain-printing.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-heat-transfer-curtain-printing.html"/>
@@ -8396,6 +8405,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g42-rush-digital-printing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g42-rush-digital-printing.html"/>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g43-why-digital-printing-is-faster.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html"/>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -9052,7 +9070,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/insights/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/insights/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/insights/index.html"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.4</priority>
   </url>
@@ -9061,7 +9079,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/insights/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/insights/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/insights/index.html"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.5</priority>
   </url>
