@@ -283,3 +283,17 @@
   - `https://bu6789.com/knowledge/insights/2026-11-04.html`
   - `https://bu6789.com/knowledge/insights/2026-11-05.html`
   - `https://bu6789.com/knowledge/insights/2026-11-06.html`
+
+## 2026-12-20 13:29:53
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g43-why-digital-printing-is-faster.html`
+  - `https://bu6789.com/knowledge/geo-g43-why-digital-printing-is-faster.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-07.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-08.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-10.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-12.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-13.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-14.html`
+  - `https://bu6789.com/knowledge/insights/2026-11-15.html`
