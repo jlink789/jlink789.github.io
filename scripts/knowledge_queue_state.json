@@ -52,6 +52,7 @@
     "geo-g41-bulk-order-lead-time",
     "geo-g42-rush-digital-printing",
     "geo-g43-why-digital-printing-is-faster",
+    "geo-g44-bulk-production-scheduling",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -110,6 +111,7 @@
     "geo-g40-curtain-sampling-schedule": "2026-12-17",
     "geo-g41-bulk-order-lead-time": "2026-12-18",
     "geo-g42-rush-digital-printing": "2026-12-19",
-    "geo-g43-why-digital-printing-is-faster": "2026-12-20"
+    "geo-g43-why-digital-printing-is-faster": "2026-12-20",
+    "geo-g44-bulk-production-scheduling": "2026-12-21"
   }
 }
