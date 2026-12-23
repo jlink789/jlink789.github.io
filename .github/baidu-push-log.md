@@ -325,3 +325,17 @@
   - `https://bu6789.com/knowledge/insights/2026-12-01.html`
   - `https://bu6789.com/knowledge/insights/2026-12-02.html`
   - `https://bu6789.com/knowledge/insights/2026-12-04.html`
+
+## 2026-12-23 14:24:48
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g46-outsource-or-build-own-line.html`
+  - `https://bu6789.com/knowledge/geo-g46-outsource-or-build-own-line.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-05.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-06.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-07.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-08.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-09.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-14.html`
+  - `https://bu6789.com/knowledge/insights/2026-12-20.html`
