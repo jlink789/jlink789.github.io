@@ -56,6 +56,7 @@
     "geo-g45-digital-vs-conventional-printing",
     "geo-g46-outsource-or-build-own-line",
     "geo-g47-is-wide-format-printing-worth-it",
+    "geo-g48-digital-vs-rotary-screen-printing",
     "heat-transfer-curtain-printing",
     "home-textile-fabric",
     "hotel-curtain-printing",
@@ -118,6 +119,7 @@
     "geo-g44-bulk-production-scheduling": "2026-12-21",
     "geo-g45-digital-vs-conventional-printing": "2026-12-22",
     "geo-g46-outsource-or-build-own-line": "2026-12-23",
-    "geo-g47-is-wide-format-printing-worth-it": "2026-12-24"
+    "geo-g47-is-wide-format-printing-worth-it": "2026-12-24",
+    "geo-g48-digital-vs-rotary-screen-printing": "2026-12-25"
   }
 }
