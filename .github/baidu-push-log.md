@@ -339,3 +339,17 @@
   - `https://bu6789.com/knowledge/insights/2026-12-09.html`
   - `https://bu6789.com/knowledge/insights/2026-12-14.html`
   - `https://bu6789.com/knowledge/insights/2026-12-20.html`
+
+## 2026-12-24 14:34:43
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g47-is-wide-format-printing-worth-it.html`
+  - `https://bu6789.com/knowledge/geo-g47-is-wide-format-printing-worth-it.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-17.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-18.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-19.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-20.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-21.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-22.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-23.html`
