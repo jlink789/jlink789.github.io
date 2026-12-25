@@ -353,3 +353,17 @@
   - `https://bu6789.com/knowledge/insights/en-2026-10-21.html`
   - `https://bu6789.com/knowledge/insights/en-2026-10-22.html`
   - `https://bu6789.com/knowledge/insights/en-2026-10-23.html`
+
+## 2026-12-25 14:46:48
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g48-digital-vs-rotary-screen-printing.html`
+  - `https://bu6789.com/knowledge/geo-g48-digital-vs-rotary-screen-printing.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-24.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-25.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-26.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-27.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-28.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-29.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-10-30.html`
