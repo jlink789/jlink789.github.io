@@ -7,7 +7,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/en-about.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/about.html"/>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -7125,6 +7125,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bu6789.com/brand-entity.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://bu6789.com/en-about.html</loc>
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/about.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/en-about.html"/>
@@ -7165,7 +7171,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -7891,7 +7897,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g47-is-wide-format-printing-worth-it.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g47-is-wide-format-printing-worth-it.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g47-is-wide-format-printing-worth-it.html"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -7901,6 +7907,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g48-digital-vs-rotary-screen-printing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g48-digital-vs-rotary-screen-printing.html"/>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://bu6789.com/knowledge/en-geo-g49-small-batch-digital-or-conventional.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g49-small-batch-digital-or-conventional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g49-small-batch-digital-or-conventional.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g49-small-batch-digital-or-conventional.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -8494,7 +8509,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g47-is-wide-format-printing-worth-it.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g47-is-wide-format-printing-worth-it.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g47-is-wide-format-printing-worth-it.html"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8504,6 +8519,15 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g48-digital-vs-rotary-screen-printing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g48-digital-vs-rotary-screen-printing.html"/>
     <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bu6789.com/knowledge/geo-g49-small-batch-digital-or-conventional.html</loc>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/geo-g49-small-batch-digital-or-conventional.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/en-geo-g49-small-batch-digital-or-conventional.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/geo-g49-small-batch-digital-or-conventional.html"/>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8557,7 +8581,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/index.html"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -8566,7 +8590,7 @@
     <xhtml:link rel="alternate" hreflang="zh" href="https://bu6789.com/knowledge/index.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bu6789.com/knowledge/index-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bu6789.com/knowledge/index.html"/>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -9451,11 +9475,5 @@
     <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bu6789.com/brand-entity.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
   </url>
 </urlset>
