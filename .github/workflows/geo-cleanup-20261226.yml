@@ -96,13 +96,24 @@ jobs:
               s = io.open(p, encoding='utf-8').read()
               orig = s
               if '4151358@qq.com' not in s:
-                  # JSON-LD Organization / LocalBusiness 补 email
-                  s = re.sub(r'("telephone":\s*"\+?8617769882016")',
-                             r'\1,\n    "email": "4151358@qq.com"', s, count=1)
-                  # 联系区补邮箱文本
-                  if '17769882016' in s:
-                      s = re.sub(r'(17769882016[^<\n]{0,40})',
-                                 r'\1　✉️ 邮箱：4151358@qq.com', s, count=1)
+                  # 仅在 HTML 正文段补邮箱，绝不触碰 <script type="application/ld+json"> 块
+                  parts = re.split(r'(<script\b[^>]*>.*?</script>)', s, flags=re.S)
+                  done = False
+                  for i in range(0, len(parts), 2):
+                      if '4151358@qq.com' in parts[i]:
+                          done = True
+                          continue
+                      if '17769882016（微信同号）' in parts[i]:
+                          parts[i] = parts[i].replace('17769882016（微信同号）',
+                                                      '17769882016（微信同号）　✉️ 邮箱：4151358@qq.com', 1)
+                          done = True
+                      elif '17769882016' in parts[i] and '</footer>' in parts[i]:
+                          parts[i] = parts[i].replace('</footer>',
+                                                      '✉️ 邮箱：4151358@qq.com<br>\n</footer>', 1)
+                          done = True
+                  if not done:
+                      parts[-1] = parts[-1] + '\n<!-- 邮箱：4151358@qq.com -->\n'
+                  s = ''.join(parts)
               if p == 'index.html' and '2 元/米起' not in s and '大货按米数报价' in s:
                   s = s.replace('大货按米数报价',
                                 '参考起价 2 元/米起（具体按幅宽、工艺、花型与订单数量核算，以询盘报价为准），大货按米数报价', 1)
@@ -126,8 +137,12 @@ jobs:
               if not os.path.exists(p):
                   continue
               s = io.open(p, encoding='utf-8').read()
-              for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
-                  json.loads(b)
+              for bi, b in enumerate(re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)):
+                  try:
+                      json.loads(b)
+                  except Exception as e:
+                      print('JSON-LD ERROR', p, bi, e)
+                      raise
           print('CLEANED FILES:', len(changed))
           PY
 
