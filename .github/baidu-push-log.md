@@ -381,3 +381,17 @@
   - `https://bu6789.com/knowledge/insights/en-2026-11-05.html`
   - `https://bu6789.com/knowledge/insights/en-2026-11-06.html`
   - `https://bu6789.com/knowledge/insights/en-2026-11-07.html`
+
+## 2026-12-27 14:19:18
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g50-hotel-project-curtain-printing.html`
+  - `https://bu6789.com/knowledge/geo-g50-hotel-project-curtain-printing.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-08.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-10.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-12.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-13.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-14.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-15.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-16.html`
