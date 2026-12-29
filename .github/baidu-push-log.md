@@ -409,3 +409,17 @@
   - `https://bu6789.com/knowledge/insights/en-2026-11-22.html`
   - `https://bu6789.com/knowledge/insights/en-2026-11-23.html`
   - `https://bu6789.com/knowledge/insights/en-2026-11-26.html`
+
+## 2026-12-29 15:33:48
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g52-interior-designer-printing-collaboration.html`
+  - `https://bu6789.com/knowledge/geo-g52-interior-designer-printing-collaboration.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-27.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-29.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-11-30.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-01.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-02.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-04.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-05.html`
