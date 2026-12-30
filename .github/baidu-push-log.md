@@ -423,3 +423,17 @@
   - `https://bu6789.com/knowledge/insights/en-2026-12-02.html`
   - `https://bu6789.com/knowledge/insights/en-2026-12-04.html`
   - `https://bu6789.com/knowledge/insights/en-2026-12-05.html`
+
+## 2026-12-30 15:00:26
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g53-export-bedding-printing-processing.html`
+  - `https://bu6789.com/knowledge/geo-g53-export-bedding-printing-processing.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-06.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-07.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-08.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-09.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-14.html`
+  - `https://bu6789.com/knowledge/insights/en-2026-12-20.html`
+  - `https://bu6789.com/knowledge/insights/index-en.html`
