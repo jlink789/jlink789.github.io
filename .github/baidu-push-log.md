@@ -437,3 +437,17 @@
   - `https://bu6789.com/knowledge/insights/en-2026-12-14.html`
   - `https://bu6789.com/knowledge/insights/en-2026-12-20.html`
   - `https://bu6789.com/knowledge/insights/index-en.html`
+
+## 2026-12-31 15:05:08
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g54-why-hotels-use-full-width.html`
+  - `https://bu6789.com/knowledge/geo-g54-why-hotels-use-full-width.html`
+  - `https://bu6789.com/knowledge/insights/index.html`
+  - `https://bu6789.com/knowledge/keqiao-bedding-printing.html`
+  - `https://bu6789.com/knowledge/keqiao-curtain-printing.html`
+  - `https://bu6789.com/knowledge/keqiao-sourcing.html`
+  - `https://bu6789.com/knowledge/keqiao-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/mural-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/one-meter-minimum-printing.html`
