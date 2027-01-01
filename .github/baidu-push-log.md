@@ -451,3 +451,17 @@
   - `https://bu6789.com/knowledge/keqiao-wallcovering-printing.html`
   - `https://bu6789.com/knowledge/mural-wallcovering-printing.html`
   - `https://bu6789.com/knowledge/one-meter-minimum-printing.html`
+
+## 2027-01-01 15:28:43
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/en-geo-g55-wallcovering-brand-supplier-selection.html`
+  - `https://bu6789.com/knowledge/geo-g55-wallcovering-brand-supplier-selection.html`
+  - `https://bu6789.com/knowledge/one-piece-full-width-printing.html`
+  - `https://bu6789.com/knowledge/outdoor-shade-printing.html`
+  - `https://bu6789.com/knowledge/polyester-curtain-printing.html`
+  - `https://bu6789.com/knowledge/polyester-fabric.html`
+  - `https://bu6789.com/knowledge/printing-process-comparison.html`
+  - `https://bu6789.com/knowledge/seamless-curtain-printing.html`
+  - `https://bu6789.com/knowledge/shaoxing-keqiao-printing-factory.html`
