@@ -465,3 +465,17 @@
   - `https://bu6789.com/knowledge/printing-process-comparison.html`
   - `https://bu6789.com/knowledge/seamless-curtain-printing.html`
   - `https://bu6789.com/knowledge/shaoxing-keqiao-printing-factory.html`
+
+## 2027-01-02 14:56:38
+- 本次拟推：9 条（核心页 0 + knowledge 9）
+- 接口返回：成功 **9** 条 / 剩余配额 1 条
+- 成功入库（已去重，不再重复提交）：
+  - `https://bu6789.com/knowledge/auto-outdoorshade-w200-price.html`
+  - `https://bu6789.com/knowledge/en-auto-outdoorshade-w200-price.html`
+  - `https://bu6789.com/knowledge/small-batch-curtain-printing.html`
+  - `https://bu6789.com/knowledge/small-batch-custom-printing.html`
+  - `https://bu6789.com/knowledge/sublimation-bedding-printing.html`
+  - `https://bu6789.com/knowledge/tablecloth-printing.html`
+  - `https://bu6789.com/knowledge/ultra-wide-wallcovering-printing.html`
+  - `https://bu6789.com/knowledge/wallcovering-digital-printing.html`
+  - `https://bu6789.com/knowledge/wallcovering-seamless.html`
